@@ -26,7 +26,7 @@
     "@sparticuz/chromium-min": "^143.0.0",
     "@tanstack/react-query": "^5.90.12",
     "ai": "^5.0.113",
-    "axios": "^1.13.2",
+    "axios": "^1.15.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
